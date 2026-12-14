@@ -37,7 +37,7 @@ Il est conçu pour les données marocaines : CIN, RIB à 24 chiffres, IBAN MA, n
 
 À 0,3, les références produit (`réf. AB123456`) et les numéros de suivi sont pris pour des CIN ou des RIB : 40 % des documents non sensibles seraient bloqués, et un outil DLP qui bloque à tort finit désactivé par les utilisateurs. Le seuil 0,6 sacrifie un peu de rappel sur les CIN écrites **sans mot-clé autour** (rappel CIN 0,894 au lieu de 0,979 à 0,5) pour éliminer ces faux positifs.
 
-### Limites (à lire avant de citer les chiffres)
+### Limites 
 
 - **Le corpus est synthétique** : documents générés à partir de 12 modèles, avec des noms et numéros fictifs. Les modèles de test sont les mêmes que ceux de développement (seules les valeurs changent), donc ces scores sont **optimistes**. Sur de vrais documents, plus variés, il faut s'attendre à des résultats plus bas, surtout pour les noms et l'OCR.
 - Les niveaux attendus (C0-C3) sont fixés par type de document, selon une politique que j'ai définie. Une vraie entreprise aurait sa propre politique de classification.

@@ -1,0 +1,232 @@
+[
+  {
+    "fichier": "001_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "salma benali"
+    ],
+    "attendu": [
+      "salma benali"
+    ]
+  },
+  {
+    "fichier": "004_email_rh.png",
+    "type": "EMAIL",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [
+      "ilyas.berrada@nova-conseil.ma"
+    ],
+    "attendu": [
+      "ilyas.berrada@nova-conseil.ma",
+      "salma.ouazzani@nova-conseil.ma"
+    ]
+  },
+  {
+    "fichier": "013_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "loubna tazi"
+    ],
+    "attendu": [
+      "loubna tazi"
+    ]
+  },
+  {
+    "fichier": "028_email_rh.eml",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "LK860924"
+    ]
+  },
+  {
+    "fichier": "033_facture.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "anas el idrissi"
+    ]
+  },
+  {
+    "fichier": "037_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "zineb alaoui"
+    ],
+    "attendu": [
+      "zineb alaoui"
+    ]
+  },
+  {
+    "fichier": "069_facture.png",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 1,
+    "predit": [
+      "zineb alaouïi"
+    ],
+    "attendu": [
+      "zineb alaoui"
+    ]
+  },
+  {
+    "fichier": "073_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "reda alaoui"
+    ],
+    "attendu": [
+      "reda alaoui"
+    ]
+  },
+  {
+    "fichier": "076_email_rh.eml",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "B117277"
+    ]
+  },
+  {
+    "fichier": "085_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "loubna filali"
+    ],
+    "attendu": [
+      "loubna filali"
+    ]
+  },
+  {
+    "fichier": "097_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "zineb tazi"
+    ],
+    "attendu": [
+      "zineb tazi"
+    ]
+  },
+  {
+    "fichier": "098_attestation_bancaire.docx",
+    "type": "PERSONNE",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [
+      "nadia bennani"
+    ],
+    "attendu": [
+      "ghita rami",
+      "nadia bennani"
+    ]
+  },
+  {
+    "fichier": "112_email_rh.png",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "DJ555142"
+    ]
+  },
+  {
+    "fichier": "124_email_rh.png",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "Z469419"
+    ]
+  },
+  {
+    "fichier": "132_contrat_travail.png",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "adif kettani",
+      "adil kettani",
+      "houda benjelloun"
+    ],
+    "attendu": [
+      "adil kettani",
+      "houda benjelloun"
+    ]
+  },
+  {
+    "fichier": "145_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "youssef lahlou"
+    ],
+    "attendu": [
+      "youssef lahlou"
+    ]
+  },
+  {
+    "fichier": "148_email_rh.eml",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "Z972501"
+    ]
+  },
+  {
+    "fichier": "148_email_rh.eml",
+    "type": "PERSONNE",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [
+      "houda tahiri"
+    ],
+    "attendu": [
+      "adil el idrissi",
+      "houda tahiri"
+    ]
+  },
+  {
+    "fichier": "149_email_identifiants.png",
+    "type": "PERSONNE",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [
+      "khadija benali"
+    ],
+    "attendu": [
+      "ghita el amrani",
+      "khadija benali"
+    ]
+  }
+]

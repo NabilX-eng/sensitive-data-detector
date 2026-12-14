@@ -1,0 +1,338 @@
+{
+  "split": "test",
+  "documents": 168,
+  "entites_attendues": 537,
+  "seuils": {
+    "0.3": {
+      "global": {
+        "precision": 0.84,
+        "rappel": 0.987,
+        "f1": 0.908
+      },
+      "vp_fp_fn": [
+        530,
+        101,
+        7
+      ],
+      "par_type": {
+        "CARTE_BANCAIRE": {
+          "precision": 0.778,
+          "rappel": 1.0,
+          "f1": 0.875,
+          "support": 14
+        },
+        "IBAN": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 14
+        },
+        "RIB": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "CIN": {
+          "precision": 0.451,
+          "rappel": 0.979,
+          "f1": 0.617,
+          "support": 47
+        },
+        "TELEPHONE": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "rappel": 0.993,
+          "f1": 0.996,
+          "support": 140
+        },
+        "PERSONNE": {
+          "precision": 0.85,
+          "rappel": 0.979,
+          "f1": 0.91,
+          "support": 238
+        }
+      },
+      "par_extraction": {
+        "texte": {
+          "precision": 0.849,
+          "rappel": 0.995,
+          "f1": 0.916
+        },
+        "ocr": {
+          "precision": 0.82,
+          "rappel": 0.97,
+          "f1": 0.888
+        }
+      },
+      "documents": {
+        "exactitude_niveau": 0.726,
+        "sensibles_precision": 0.778,
+        "sensibles_rappel": 1.0,
+        "sensibles_f1": 0.875,
+        "taux_faux_positifs_dlp": 0.4,
+        "matrice_confusion": {
+          "C0->C0": 14,
+          "C0->C1": 14,
+          "C1->C1": 14,
+          "C1->C2": 12,
+          "C1->C3": 16,
+          "C2->C2": 10,
+          "C2->C3": 4,
+          "C3->C3": 84
+        }
+      }
+    },
+    "0.5": {
+      "global": {
+        "precision": 0.928,
+        "rappel": 0.987,
+        "f1": 0.957
+      },
+      "vp_fp_fn": [
+        530,
+        41,
+        7
+      ],
+      "par_type": {
+        "CARTE_BANCAIRE": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 14
+        },
+        "IBAN": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 14
+        },
+        "RIB": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "CIN": {
+          "precision": 1.0,
+          "rappel": 0.979,
+          "f1": 0.989,
+          "support": 47
+        },
+        "TELEPHONE": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "rappel": 0.993,
+          "f1": 0.996,
+          "support": 140
+        },
+        "PERSONNE": {
+          "precision": 0.85,
+          "rappel": 0.979,
+          "f1": 0.91,
+          "support": 238
+        }
+      },
+      "par_extraction": {
+        "texte": {
+          "precision": 0.937,
+          "rappel": 0.995,
+          "f1": 0.965
+        },
+        "ocr": {
+          "precision": 0.909,
+          "rappel": 0.97,
+          "f1": 0.938
+        }
+      },
+      "documents": {
+        "exactitude_niveau": 0.976,
+        "sensibles_precision": 1.0,
+        "sensibles_rappel": 1.0,
+        "sensibles_f1": 1.0,
+        "taux_faux_positifs_dlp": 0.0,
+        "matrice_confusion": {
+          "C0->C0": 28,
+          "C1->C1": 42,
+          "C2->C2": 10,
+          "C2->C3": 4,
+          "C3->C3": 84
+        }
+      }
+    },
+    "0.6": {
+      "global": {
+        "precision": 0.983,
+        "rappel": 0.98,
+        "f1": 0.981
+      },
+      "vp_fp_fn": [
+        526,
+        9,
+        11
+      ],
+      "par_type": {
+        "CARTE_BANCAIRE": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 14
+        },
+        "IBAN": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 14
+        },
+        "RIB": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "CIN": {
+          "precision": 1.0,
+          "rappel": 0.894,
+          "f1": 0.944,
+          "support": 47
+        },
+        "TELEPHONE": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "rappel": 0.993,
+          "f1": 0.996,
+          "support": 140
+        },
+        "PERSONNE": {
+          "precision": 0.963,
+          "rappel": 0.979,
+          "f1": 0.971,
+          "support": 238
+        }
+      },
+      "par_extraction": {
+        "texte": {
+          "precision": 0.995,
+          "rappel": 0.987,
+          "f1": 0.991
+        },
+        "ocr": {
+          "precision": 0.958,
+          "rappel": 0.963,
+          "f1": 0.96
+        }
+      },
+      "documents": {
+        "exactitude_niveau": 0.988,
+        "sensibles_precision": 1.0,
+        "sensibles_rappel": 0.98,
+        "sensibles_f1": 0.99,
+        "taux_faux_positifs_dlp": 0.0,
+        "matrice_confusion": {
+          "C0->C0": 28,
+          "C1->C1": 42,
+          "C2->C1": 2,
+          "C2->C2": 12,
+          "C3->C3": 84
+        }
+      }
+    },
+    "0.8": {
+      "global": {
+        "precision": 0.983,
+        "rappel": 0.965,
+        "f1": 0.974
+      },
+      "vp_fp_fn": [
+        518,
+        9,
+        19
+      ],
+      "par_type": {
+        "CARTE_BANCAIRE": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 14
+        },
+        "IBAN": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 14
+        },
+        "RIB": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "CIN": {
+          "precision": 1.0,
+          "rappel": 0.894,
+          "f1": 0.944,
+          "support": 47
+        },
+        "TELEPHONE": {
+          "precision": 1.0,
+          "rappel": 1.0,
+          "f1": 1.0,
+          "support": 42
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "rappel": 0.993,
+          "f1": 0.996,
+          "support": 140
+        },
+        "PERSONNE": {
+          "precision": 0.962,
+          "rappel": 0.945,
+          "f1": 0.953,
+          "support": 238
+        }
+      },
+      "par_extraction": {
+        "texte": {
+          "precision": 0.995,
+          "rappel": 0.973,
+          "f1": 0.984
+        },
+        "ocr": {
+          "precision": 0.957,
+          "rappel": 0.945,
+          "f1": 0.951
+        }
+      },
+      "documents": {
+        "exactitude_niveau": 0.988,
+        "sensibles_precision": 1.0,
+        "sensibles_rappel": 0.98,
+        "sensibles_f1": 0.99,
+        "taux_faux_positifs_dlp": 0.0,
+        "matrice_confusion": {
+          "C0->C0": 28,
+          "C1->C1": 42,
+          "C2->C1": 2,
+          "C2->C2": 12,
+          "C3->C3": 84
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "fichier": "004_email_rh.eml",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "XW616261"
+    ]
+  },
+  {
+    "fichier": "025_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "hamza alaoui"
+    ],
+    "attendu": [
+      "hamza alaoui"
+    ]
+  },
+  {
+    "fichier": "028_email_rh.eml",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "N346981"
+    ]
+  },
+  {
+    "fichier": "037_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "khadija benali"
+    ],
+    "attendu": [
+      "khadija benali"
+    ]
+  },
+  {
+    "fichier": "041_email_identifiants.eml",
+    "type": "PERSONNE",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [
+      "nadia filali"
+    ],
+    "attendu": [
+      "adil amrani",
+      "nadia filali"
+    ]
+  },
+  {
+    "fichier": "042_email_logistique.png",
+    "type": "EMAIL",
+    "faux_positifs": 1,
+    "faux_negatifs": 1,
+    "predit": [
+      "mohamed.mansouri@maghreb-logistique.ma",
+      "nadia.naciri@atias-distribution.ma"
+    ],
+    "attendu": [
+      "mohamed.mansouri@maghreb-logistique.ma",
+      "nadia.naciri@atlas-distribution.ma"
+    ]
+  },
+  {
+    "fichier": "052_email_rh.eml",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "RE173339"
+    ]
+  },
+  {
+    "fichier": "061_fiche_paie.pdf",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "reda benjelloun"
+    ],
+    "attendu": [
+      "reda benjelloun"
+    ]
+  },
+  {
+    "fichier": "064_email_rh.png",
+    "type": "CIN",
+    "faux_positifs": 0,
+    "faux_negatifs": 1,
+    "predit": [],
+    "attendu": [
+      "AD857897"
+    ]
+  },
+  {
+    "fichier": "073_fiche_paie.png",
+    "type": "PERSONNE",
+    "faux_positifs": 1,
+    "faux_negatifs": 0,
+    "predit": [
+      "analyste ancienneté",
+      "zineb amrani"
+    ],
+    "attendu": [
+      "zineb amrani"
+    ]
+  }
+]
